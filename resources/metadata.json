@@ -1,21 +1,21 @@
 {
     "family": "Chiron Sung HK",
-    "version": "1.024",
+    "version": "1.025",
     "upstream": {
         "name": "Source Han Serif",
         "version": "2.003"
     },
     "upstreamDifferences": {
-        "cjkAdditions": 1822,
+        "cjkAdditions": 1852,
         "cjkRedesignsTC": 2152,
         "cjkRemapsTC": 3248,
-        "cjkRedesignsNonTC": 2257,
+        "cjkRedesignsNonTC": 2267,
         "cjkRemapsNonTC": 239,
         "lgcAdditions": 413,
         "lgcReplacements": 510,
         "lgcRemaps": 15
     },
     "webfont": {
-        "count": 32623
+        "count": 32751
     }
 }
