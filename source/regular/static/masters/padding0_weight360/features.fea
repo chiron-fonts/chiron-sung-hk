@@ -148,7 +148,7 @@ languagesystem cyrl BGR; # Bulgarian
 ## > Remote Merge End: Glyph Classes <
 
 table head {
-  FontRevision 1.024;
+  FontRevision 1.025;
 } head;
 
 table hhea {
@@ -6830,18 +6830,18 @@ feature halt {
   position \736 <-250 0 -500 0>;
   position \1404 <0 0 -500 0>;
   position \1405 <0 0 -500 0>;
-  position \1411 <-500 0 -500 0>;
-  position \1412 <0 0 -500 0>;
-  position \1413 <-500 0 -500 0>;
-  position \1414 <0 0 -500 0>;
-  position \1415 <-500 0 -500 0>;
-  position \1416 <0 0 -500 0>;
-  position \1417 <-500 0 -500 0>;
-  position \1418 <0 0 -500 0>;
+  position \1411 <-440 0 -500 0>;
+  position \1412 <-60 0 -500 0>;
+  position \1413 <-440 0 -500 0>;
+  position \1414 <-60 0 -500 0>;
+  position \1415 <-420 0 -500 0>;
+  position \1416 <-80 0 -500 0>;
+  position \1417 <-420 0 -500 0>;
+  position \1418 <-80 0 -500 0>;
   position \1419 <-500 0 -500 0>;
   position \1420 <0 0 -500 0>;
-  position \1423 <-500 0 -500 0>;
-  position \1424 <0 0 -500 0>;
+  position \1423 <-420 0 -500 0>;
+  position \1424 <-80 0 -500 0>;
   position \1425 <-500 0 -500 0>;
   position \1426 <0 0 -500 0>;
   position \1427 <-500 0 -500 0>;
@@ -6861,8 +6861,8 @@ feature halt {
   position \58988 <0 0 -500 0>;
   position \59000 <-250 0 -500 0>;
   position \59001 <-250 0 -500 0>;
-  position \59033 <-500 0 -500 0>;
-  position \59035 <0 0 -500 0>;
+  position \59033 <-440 0 -500 0>;
+  position \59035 <-60 0 -500 0>;
   position \59065 <-500 0 -500 0>;
   position \59066 <-250 0 -500 0>;
   position \59067 <0 0 -500 0>;
@@ -21401,24 +21401,42 @@ feature palt {
   # position \1408 <-28 0 -108 0>; # # Disable palt for Dingbats
   # position \1409 <-28 0 -33 0>; # # Disable palt for Dingbats
   # position \1411 <-493 0 -500 0>; # # Disable palt for Dingbats
+  position \1411 <-240 0 -300 0>; # Reactivate with adjusted params for '〈'
   # position \1412 <-7 0 -500 0>; # # Disable palt for Dingbats
+  position \1412 <-60 0 -300 0>; # Reactivate with adjusted params for '〉'
   # position \1413 <-493 0 -500 0>; # # Disable palt for Dingbats
+  position \1413 <-240 0 -300 0>; # Reactivate with adjusted params for '《'
   # position \1414 <-8 0 -500 0>; # # Disable palt for Dingbats
+  position \1414 <-60 0 -300 0>; # Reactivate with adjusted params for '》'
   # position \1415 <-493 0 -500 0>; # # Disable palt for Dingbats
+  position \1415 <-220 0 -300 0>; # Reactivate with adjusted params for '「'
   # position \1416 <-7 0 -500 0>; # # Disable palt for Dingbats
+  position \1416 <-80 0 -300 0>; # Reactivate with adjusted params for '」'
   # position \1417 <-503 0 -500 0>; # # Disable palt for Dingbats
+  position \1417 <-220 0 -300 0>; # Reactivate with adjusted params for '『'
   # position \1418 <3 0 -500 0>; # # Disable palt for Dingbats
+  position \1418 <-80 0 -300 0>; # Reactivate with adjusted params for '』'
   # position \1419 <-493 0 -500 0>; # # Disable palt for Dingbats
+  position \1419 <-300 0 -300 0>; # Reactivate with adjusted params for '【'
   # position \1420 <-7 0 -500 0>; # # Disable palt for Dingbats
+  position \1420 <0 0 -300 0>; # Reactivate with adjusted params for '】'
   # position \1421 <-80 0 -160 0>; # # Disable palt for Dingbats
   # position \1423 <-492 0 -500 0>; # # Disable palt for Dingbats
+  position \1423 <-220 0 -300 0>; # Reactivate with adjusted params for '〔'
   # position \1424 <-8 0 -500 0>; # # Disable palt for Dingbats
+  position \1424 <-80 0 -300 0>; # Reactivate with adjusted params for '〕'
   # position \1425 <-500 0 -500 0>; # # Disable palt for Dingbats
+  position \1425 <-300 0 -300 0>; # Reactivate with adjusted params for '〖'
   # position \1426 <0 0 -500 0>; # # Disable palt for Dingbats
+  position \1426 <0 0 -300 0>; # Reactivate with adjusted params for '〗'
   # position \1427 <-503 0 -500 0>; # # Disable palt for Dingbats
+  position \1427 <-300 0 -300 0>; # Reactivate with adjusted params for '〘'
   # position \1428 <3 0 -500 0>; # # Disable palt for Dingbats
+  position \1428 <0 0 -300 0>; # Reactivate with adjusted params for '〙'
   # position \1429 <-500 0 -500 0>; # # Disable palt for Dingbats
+  position \1429 <-300 0 -300 0>; # Reactivate with adjusted params for '〚'
   # position \1430 <0 0 -500 0>; # # Disable palt for Dingbats
+  position \1430 <0 0 -300 0>; # Reactivate with adjusted params for '〛'
   # position \1432 <-500 0 -500 0>; # # Disable palt for Dingbats
   # position \1433 <0 0 -500 0>; # # Disable palt for Dingbats
   # position \1434 <0 0 -500 0>; # # Disable palt for Dingbats
@@ -21627,7 +21645,9 @@ feature palt {
   # position \58980 <-90 0 -180 0>; # # Disable palt for Dingbats
   # position \58981 <-402 0 -804 0>; # # Disable palt for Dingbats
   # position \58982 <-477 0 -500 0>; # # Disable palt for Dingbats
+  position \58982 <-300 0 -300 0>; # Reactivate with adjusted params for '（'
   # position \58983 <-23 0 -500 0>; # # Disable palt for Dingbats
+  position \58983 <0 0 -300 0>; # Reactivate with adjusted params for '）'
   # position \58984 <-90 0 -180 0>; # # Disable palt for Dingbats
   # position \58985 <-80 0 -160 0>; # # Disable palt for Dingbats
   # position \58986 <-20 0 -500 0>; # # Disable palt for Dingbats
@@ -21677,7 +21697,9 @@ feature palt {
   position \59031 <-124 0 -239 0>;
   position \59032 <-161 0 -309 0>;
   # position \59033 <-493 0 -500 0>; # # Disable palt for Dingbats
+  position \59033 <-240 0 -300 0>; # Reactivate with adjusted params for '［'
   # position \59035 <-7 0 -500 0>; # # Disable palt for Dingbats
+  position \59035 <-60 0 -300 0>; # Reactivate with adjusted params for '］'
   # position \59036 <-259 0 -500 0>; # # Disable palt for Dingbats
   # position \59038 <-269 0 -600 0>; # # Disable palt for Dingbats
   position \59039 <-195 0 -340 0>;
@@ -21707,8 +21729,10 @@ feature palt {
   position \59063 <-183 0 -332 0>;
   position \59064 <-173 0 -350 0>;
   # position \59065 <-502 0 -500 0>; # # Disable palt for Dingbats
+  position \59065 <-300 0 -300 0>; # Reactivate with adjusted params for '｛'
   # position \59066 <-230 0 -460 0>; # # Disable palt for Dingbats
   # position \59067 <2 0 -500 0>; # # Disable palt for Dingbats
+  position \59067 <0 0 -300 0>; # Reactivate with adjusted params for '｝'
   # position \59068 <-493 0 -500 0>; # # Disable palt for Dingbats
   # position \59069 <-7 0 -500 0>; # # Disable palt for Dingbats
   # position \59138 <-121 0 -241 0>; # # Disable palt for Dingbats
@@ -21743,27 +21767,27 @@ feature vhal {
   position \58907 <0 0 0 -500>;
   position \58908 <0 0 0 -500>;
   position \58909 <0 0 0 -500>;
-  position \58914 <0 500 0 -500>;
-  position \58915 <0 0 0 -500>;
+  position \58914 <0 540 0 -500>;
+  position \58915 <0 -40 0 -500>;
   position \58919 <0 250 0 -500>;
-  position \58922 <0 500 0 -500>;
-  position \58923 <0 0 0 -500>;
-  position \58924 <0 500 0 -500>;
-  position \58925 <0 0 0 -500>;
-  position \58926 <0 500 0 -500>;
-  position \58927 <0 0 0 -500>;
-  position \58928 <0 500 0 -500>;
-  position \58929 <0 0 0 -500>;
-  position \58930 <0 500 0 -500>;
-  position \58931 <0 0 0 -500>;
-  position \58932 <0 500 0 -500>;
-  position \58933 <0 0 0 -500>;
-  position \58934 <0 500 0 -500>;
-  position \58935 <0 0 0 -500>;
-  position \58936 <0 500 0 -500>;
-  position \58937 <0 0 0 -500>;
-  position \58940 <0 500 0 -500>;
-  position \58941 <0 0 0 -500>;
+  position \58922 <0 540 0 -500>;
+  position \58923 <0 -40 0 -500>;
+  position \58924 <0 540 0 -500>;
+  position \58925 <0 -40 0 -500>;
+  position \58926 <0 540 0 -500>;
+  position \58927 <0 -40 0 -500>;
+  position \58928 <0 540 0 -500>;
+  position \58929 <0 -40 0 -500>;
+  position \58930 <0 540 0 -500>;
+  position \58931 <0 -40 0 -500>;
+  position \58932 <0 540 0 -500>;
+  position \58933 <0 -40 0 -500>;
+  position \58934 <0 530 0 -500>;
+  position \58935 <0 -30 0 -500>;
+  position \58936 <0 520 0 -500>;
+  position \58937 <0 -20 0 -500>;
+  position \58940 <0 540 0 -500>;
+  position \58941 <0 -40 0 -500>;
   # position \63052 <0 250 0 -500>; # Manual feature removal
   # position \63053 <0 250 0 -500>; # Manual feature removal
   # position \63055 <0 250 0 -500>; # Manual feature removal
@@ -21944,25 +21968,45 @@ feature vpal {
   # position \58908 <0 0 0 -500>; # # Disable vpal for Dingbats
   # position \58909 <0 0 0 -500>; # # Disable vpal for Dingbats
   # position \58914 <0 500 0 -500>; # # Disable vpal for Dingbats
+  position \58914 <0 340 0 -300>; # Reactivate with adjusted params for '︗'
   # position \58915 <0 0 0 -500>; # # Disable vpal for Dingbats
+  position \58915 <0 -40 0 -300>; # Reactivate with adjusted params for '︘'
   # position \58922 <0 486 0 -500>; # # Disable vpal for Dingbats
+  position \58922 <0 340 0 -300>; # Reactivate with adjusted params for '︵'
   # position \58923 <0 13 0 -500>; # # Disable vpal for Dingbats
+  position \58923 <0 -40 0 -300>; # Reactivate with adjusted params for '︶'
   # position \58924 <0 545 0 -500>; # # Disable vpal for Dingbats
+  position \58924 <0 340 0 -300>; # Reactivate with adjusted params for '︷'
   # position \58925 <0 -43 0 -500>; # # Disable vpal for Dingbats
+  position \58925 <0 -40 0 -300>; # Reactivate with adjusted params for '︸'
   # position \58926 <0 503 0 -500>; # # Disable vpal for Dingbats
+  position \58926 <0 340 0 -300>; # Reactivate with adjusted params for '︹'
   # position \58927 <0 -3 0 -500>; # # Disable vpal for Dingbats
+  position \58927 <0 -40 0 -300>; # Reactivate with adjusted params for '︺'
   # position \58928 <0 503 0 -500>; # # Disable vpal for Dingbats
+  position \58928 <0 340 0 -300>; # Reactivate with adjusted params for '︻'
   # position \58929 <0 -3 0 -500>; # # Disable vpal for Dingbats
+  position \58929 <0 -40 0 -300>; # Reactivate with adjusted params for '︼'
   # position \58930 <0 502 0 -500>; # # Disable vpal for Dingbats
+  position \58930 <0 340 0 -300>; # Reactivate with adjusted params for '︽'
   # position \58931 <0 -2 0 -500>; # # Disable vpal for Dingbats
+  position \58931 <0 -40 0 -300>; # Reactivate with adjusted params for '︾'
   # position \58932 <0 503 0 -500>; # # Disable vpal for Dingbats
+  position \58932 <0 340 0 -300>; # Reactivate with adjusted params for '︿'
   # position \58933 <0 -3 0 -500>; # # Disable vpal for Dingbats
+  position \58933 <0 -40 0 -300>; # Reactivate with adjusted params for '﹀'
   # position \58934 <0 503 0 -500>; # # Disable vpal for Dingbats
+  position \58934 <0 330 0 -300>; # Reactivate with adjusted params for '﹁'
   # position \58935 <0 1 0 -500>; # # Disable vpal for Dingbats
+  position \58935 <0 -30 0 -300>; # Reactivate with adjusted params for '﹂'
   # position \58936 <0 503 0 -500>; # # Disable vpal for Dingbats
+  position \58936 <0 320 0 -300>; # Reactivate with adjusted params for '﹃'
   # position \58937 <0 -3 0 -500>; # # Disable vpal for Dingbats
+  position \58937 <0 -20 0 -300>; # Reactivate with adjusted params for '﹄'
   # position \58940 <0 503 0 -500>; # # Disable vpal for Dingbats
+  position \58940 <0 340 0 -300>; # Reactivate with adjusted params for '﹇'
   # position \58941 <0 -3 0 -500>; # # Disable vpal for Dingbats
+  position \58941 <0 -40 0 -300>; # Reactivate with adjusted params for '﹈'
   # position \58975 <0 59 0 -124>; # # Disable vpal for Dingbats
   # position \58976 <0 -84 0 -466>; # # Disable vpal for Dingbats
   # position \58977 <0 56 0 -110>; # # Disable vpal for Dingbats
@@ -22802,3 +22846,140 @@ feature ss15 {
 
 
 ## > Custom Merge End: feature.vpal <
+
+
+
+# CHWS TABLE
+
+@punct_open = [ \1411 \1413 \1415 \1417 \1419 \1423 \1425 \58982 \59033 \59065 \1427 \1429 ];
+
+# Closing brackets/quotes (ink sits on the left half; 500u empty on right)
+@punct_close = [ \1412 \1414 \1416 \1418 \1420 \1424 \1426 \58983 \59035 \59067 \1428 \1430 ];
+
+# Centered stops/commas (ink centered; ~250u empty on left & right)
+@punct_mid_stop = [ \63052 \63053 \63055 \63056 ];
+
+# Centered colons/semicolons (ink centered; ~250u empty on left & right)
+@punct_mid_colon = [ \59000 \59001 ];
+
+# Combined centered punctuation class
+@punct_mid = [@punct_mid_stop @punct_mid_colon];
+
+# 2. Define Reusable Single-Positioning Lookups
+# ------------------------------------------------------------------------------
+# Separating adjustments into named lookups prevents GPOS subtable bloat
+# and makes values easy to tweak in one place.
+
+lookup trim_left_500 {
+    pos @punct_open <-500 0 -500 0>;
+} trim_left_500;
+
+lookup trim_right_500 {
+    pos @punct_close <0 0 -500 0>;
+} trim_right_500;
+
+lookup trim_left_250 {
+    pos @punct_mid <-250 0 -250 0>;
+} trim_left_250;
+
+lookup trim_right_250 {
+    pos @punct_mid <0 0 -250 0>;
+} trim_right_250;
+
+
+# 3. Contextual Chaining Rules (chws)
+# ------------------------------------------------------------------------------
+
+feature chws {
+
+    # Case A: Closing bracket + Centered comma/period (e.g., 」， 》。 ）．)
+    # Trims 250u from right of bracket + 250u from left of stop = 500u total saved
+    pos @punct_close' lookup trim_right_250 @punct_mid;
+    pos @punct_close @punct_mid' lookup trim_left_250;
+
+    # Case B: Centered colon/comma + Opening bracket (e.g., ：「 ，「 ；《)
+    # Trims 250u from right of colon + 250u from left of bracket = 500u total saved
+    # Do NOT trim @punct_mid; only shift & trim @punct_open by 500u
+    pos @punct_mid @punct_open' lookup trim_left_500;
+
+    # Case C: Closing bracket + Opening bracket (e.g., ）「 》《 」『)
+    # Trims 500u from right of closing bracket, or 250u from each
+    pos @punct_close' lookup trim_right_500 @punct_open;
+
+    # Case D: Nested Opening brackets (e.g., （「 《『)
+    # Keeps outer bracket full-width, pulls inner bracket 500u closer
+    pos @punct_open @punct_open' lookup trim_left_500;
+
+    # Case E: Nested Closing brackets (e.g., 」） 』》)
+    # Trims 500u whitespace between the inner and outer closing brackets
+    pos @punct_close' lookup trim_right_500 @punct_close;
+
+} chws;
+
+# Vertical opening brackets/quotes (ink sits on the bottom half; 500u empty on top)
+@vpunct_open = [ \58932 \58930 \58934 \58936 \58928 \58926 \58914 \58922 \58940 \58924 \65056 \65058 ];
+
+# Vertical closing brackets/quotes (ink sits on the top half; 500u empty on bottom)
+@vpunct_close = [ \58933 \58931 \58935 \58937 \58929 \58927 \58915 \58923 \58941 \58925 \65057 \65059 ];
+
+# Vertical centered stops/commas (ink centered; ~250u empty on top & bottom)
+# Note: Include .vert names here if your font substitutes them in 'vert'
+@vpunct_mid_stop = [ \63052 \63053 \63055 \63056 ];
+
+# Vertical centered colons/semicolons (ink centered; ~250u empty on top & bottom)
+@vpunct_mid_colon = [ \59000 \59001 ];
+
+@vpunct_mid = [@vpunct_mid_stop @vpunct_mid_colon];
+
+# 2. Define Reusable Vertical Single-Positioning Lookups
+# ------------------------------------------------------------------------------
+# Format: <xPlacement yPlacement xAdvance yAdvance>
+# +yPlacement shifts glyph UP; -yAdvance reduces total vertical height.
+
+lookup vtrim_top_500 {
+    pos @vpunct_open <0 500 0 -500>;
+} vtrim_top_500;
+
+lookup vtrim_bottom_500 {
+    pos @vpunct_close <0 0 0 -500>;
+} vtrim_bottom_500;
+
+lookup vtrim_close_bottom_250 {
+    pos @vpunct_close <0 0 0 -250>;
+} vtrim_close_bottom_250;
+
+lookup vtrim_mid_top_250 {
+    pos @vpunct_mid <0 250 0 -250>;
+} vtrim_mid_top_250;
+
+lookup vtrim_mid_bottom_250 {
+    pos @vpunct_mid <0 0 0 -250>;
+} vtrim_mid_bottom_250;
+
+
+# 3. Vertical Contextual Chaining Rules (vchw)
+# ------------------------------------------------------------------------------
+
+feature vchw {
+
+    # Case A: Vertical closing bracket + Centered comma/period (e.g., ﹂， ︾。)
+    # Option 1 (Balanced): Trims 250u from bottom of bracket + 250u from top of stop
+    pos @vpunct_close' lookup vtrim_close_bottom_250 @vpunct_mid;
+    pos @vpunct_close @vpunct_mid' lookup vtrim_mid_top_250;
+    # Option 2 (Preserve centered comma): Comment out the 2 lines above and use:
+    # pos @vpunct_close' lookup vtrim_bottom_500 @vpunct_mid;
+
+    # Case B: Centered colon/comma + Vertical opening bracket (e.g., ：﹁ ，︽)
+    # Do NOT trim @vpunct_mid; only shift & trim @vpunct_open by 500u
+    pos @vpunct_mid @vpunct_open' lookup vtrim_top_500;
+
+    # Case C: Vertical closing bracket + Vertical opening bracket (e.g., ︶﹁ ︾︽)
+    pos @vpunct_close' lookup vtrim_bottom_500 @vpunct_open;
+
+    # Case D: Nested Vertical opening brackets (e.g., ︵﹁ ︽﹃)
+    pos @vpunct_open @vpunct_open' lookup vtrim_top_500;
+
+    # Case E: Nested Vertical closing brackets (e.g., ﹂︶ ﹄︾)
+    pos @vpunct_close' lookup vtrim_bottom_500 @vpunct_close;
+
+} vchw;
