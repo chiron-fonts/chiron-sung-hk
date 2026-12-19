@@ -126,6 +126,11 @@ body {
 
 昭源宋體採用 SIL Open Font License 版本 1.1 授權，使用者可以本字體作商業或非商業用途，完全免費。詳情請參閲 [LICENSE.md](LICENSE.md) 檔（只提供英文版本）。
 
+## 昭源系列其他字體
+
+- [昭源黑體](https://github.com/chiron-fonts/chiron-hei-hk)
+- [昭源環方](https://github.com/chiron-fonts/chiron-go-round-tc)
+
 ## 贊助
 
 假如滿意我在「昭源宋體」所做的工作，而想表達心意或支持，[歡迎通過 Paypal.me 捐助本人](https://www.paypal.com/paypalme/tamcyhk)，金額不拘，先此致謝。
